@@ -1,0 +1,14 @@
+Dataset: MIT
+Equation: sin((sigmoid(sin(v3))*2.1622))
+reward: 0.644012
+time: 55.544000
+R2: 0.456527
+complexity: 6.000000
+RMSE: 0.003181
+MAE: 0.002259
+MAPE: 0.002260
+sMAPE: 0.002261
+wMAPE: 0.002257
+ACC2: 0.992000
+ACC3: 0.259556
+ACC4: 0.053333
